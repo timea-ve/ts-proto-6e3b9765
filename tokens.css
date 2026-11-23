@@ -1,0 +1,34 @@
+/* Generated from the Paper file's design tokens by build/tokens.py. */
+:root {
+  --card: oklch(100% 0 0);
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-lg: 18px;
+  --text-detail: 13px;
+  --text-tab-desktop: 15px;
+  --text-page-title: 28px;
+  --text-heading: 18px;
+  --text-pill: 14px;
+  --text-status-line: 15px;
+  --text-button-small: 14px;
+  --text-button: 15px;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --weight-page-title: 700;
+  --weight-heading: 600;
+  --weight-pill: 500;
+  --weight-pill-selected: 600;
+  --weight-button: 600;
+  --leading-page-title: 52px;
+  --spacing-1: 4px;
+  --spacing-2: 8px;
+  --spacing-3: 12px;
+  --spacing-4: 16px;
+  --spacing-6: 24px;
+  --spacing-8: 32px;
+  --spacing-12: 48px;
+  --spacing-16: 64px;
+  --spacing-5: 20px;
+  --radius-2xl: 16px;
+}
