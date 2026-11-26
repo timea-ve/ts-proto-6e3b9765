@@ -6,6 +6,48 @@ window.PROTO_SCREENS = [
   "height": null
  },
  {
+  "id": "4J3I-1",
+  "name": "Overview \u00b7 everything OK",
+  "slug": "overview-everything-ok",
+  "height": null,
+  "minHeight": 943
+ },
+ {
+  "id": "4L14-1",
+  "name": "Overview \u00b7 instrument in Alarm",
+  "slug": "overview-instrument-in-alarm",
+  "height": null,
+  "minHeight": 943
+ },
+ {
+  "id": "4JFI-1",
+  "name": "Overview \u00b7 stopped reporting",
+  "slug": "overview-stopped-reporting",
+  "height": null,
+  "minHeight": 943
+ },
+ {
+  "id": "4J7I-1",
+  "name": "Overview \u00b7 loading",
+  "slug": "overview-loading",
+  "height": null,
+  "minHeight": 857
+ },
+ {
+  "id": "4JBI-1",
+  "name": "Overview \u00b7 could not load",
+  "slug": "overview-could-not-load",
+  "height": null,
+  "minHeight": 594
+ },
+ {
+  "id": "4JJI-1",
+  "name": "Overview \u00b7 new instrument, no data yet",
+  "slug": "overview-new-instrument-no-data-yet",
+  "height": null,
+  "minHeight": 566
+ },
+ {
   "id": "4C7N-0",
   "name": "Overview \u00b7 add to a watchlist, menu open",
   "slug": "overview-add-to-a-watchlist-menu-open",
@@ -24,6 +66,20 @@ window.PROTO_SCREENS = [
   "name": "Health \u00b7 final proposal",
   "slug": "health-final-proposal",
   "height": null
+ },
+ {
+  "id": "4KJA-0",
+  "name": "Health \u00b7 opened from the calendar, 11 Sep",
+  "slug": "health-opened-from-the-calendar-11-sep",
+  "height": null,
+  "minHeight": 1238
+ },
+ {
+  "id": "4KU7-2",
+  "name": "Health \u00b7 instrument in Alarm",
+  "slug": "health-instrument-in-alarm",
+  "height": null,
+  "minHeight": 1238
  },
  {
   "id": "3LB4-2",
@@ -70,10 +126,38 @@ window.PROTO_SCREENS = [
   "height": null
  },
  {
+  "id": "4KBH-0",
+  "name": "Quality \u00b7 Calibration \u00b7 history, all 30 shown",
+  "slug": "quality-calibration-history-all-30-shown",
+  "height": null,
+  "minHeight": 2444
+ },
+ {
   "id": "4HBP-0",
   "name": "Quality \u00b7 Proteomics QC \u00b7 with Header C",
   "slug": "quality-proteomics-qc-with-header-c",
   "height": null
+ },
+ {
+  "id": "4JUI-0",
+  "name": "Quality \u00b7 Proteomics QC \u00b7 loading",
+  "slug": "quality-proteomics-qc-loading",
+  "height": null,
+  "minHeight": 752
+ },
+ {
+  "id": "4JPE-0",
+  "name": "Quality \u00b7 Proteomics QC \u00b7 no QC runs yet",
+  "slug": "quality-proteomics-qc-no-qc-runs-yet",
+  "height": null,
+  "minHeight": 554
+ },
+ {
+  "id": "4K0U-0",
+  "name": "Quality \u00b7 Proteomics QC \u00b7 could not load",
+  "slug": "quality-proteomics-qc-could-not-load",
+  "height": null,
+  "minHeight": 612
  },
  {
   "id": "4BY8-0",
@@ -87,6 +171,27 @@ window.PROTO_SCREENS = [
   "name": "Software \u00b7 with Header C",
   "slug": "software-with-header-c",
   "height": null
+ },
+ {
+  "id": "4K2B-0",
+  "name": "Software \u00b7 loading",
+  "slug": "software-loading",
+  "height": null,
+  "minHeight": 597
+ },
+ {
+  "id": "4K4W-0",
+  "name": "Software \u00b7 nothing reported yet",
+  "slug": "software-nothing-reported-yet",
+  "height": null,
+  "minHeight": 494
+ },
+ {
+  "id": "4K8U-0",
+  "name": "Software \u00b7 could not load",
+  "slug": "software-could-not-load",
+  "height": null,
+  "minHeight": 530
  },
  {
   "id": "3UOR-1",

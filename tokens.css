@@ -1,6 +1,20 @@
 /* Generated from the Paper file's design tokens by build/tokens.py. */
 :root {
   --card: oklch(100% 0 0);
+  --color-ink: #0B0B0C;
+  --color-text-second: #55585F;
+  --color-mark: #7E838A;
+  --color-line: #E6E8EA;
+  --color-fill-soft: #EEF0F2;
+  --color-white: #FFFFFF;
+  --color-blue: #0071BC;
+  --color-blue-pale: #D9EEFF;
+  --color-ok: #15803D;
+  --color-warning: #F1C21B;
+  --color-warning-text: #A88600;
+  --color-alarm: #DC2626;
+  --color-blue-on-pale: #0067AC;
+  --color-fill-hover: #DFE2E6;
   --text-xs: 12px;
   --text-sm: 14px;
   --text-lg: 18px;
