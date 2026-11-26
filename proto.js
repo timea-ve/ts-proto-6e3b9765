@@ -40,6 +40,23 @@
   (links[id] || []).forEach(bind);
   if (hasTopBar) header.forEach(bind);
 
+  function classify(h) {
+    var cs = getComputedStyle(h), r = h.getBoundingClientRect();
+    var bg = cs.backgroundColor;
+    var hasBg = bg && bg !== "rgba(0, 0, 0, 0)" && bg !== "transparent" && bg !== "rgb(255, 255, 255)";
+    var hasFullBorder = parseFloat(cs.borderTopWidth) > 0 && parseFloat(cs.borderLeftWidth) > 0;
+    var radius = parseFloat(cs.borderRadius) || 0;
+    if (r.width >= 480) { h.classList.add("proto-h-row"); return; }
+    if (h.closest("[data-overlay]")) { h.classList.add("proto-h-menu"); return; }
+    if (hasBg) { h.classList.add("proto-h-fill"); return; }
+    if (hasFullBorder) { h.classList.add("proto-h-outline"); return; }
+    if (radius >= 8) { h.classList.add("proto-h-pill"); return; }
+    var textEl = h.querySelector("*") || h;
+    var tc = getComputedStyle(textEl).color;
+    h.classList.add(tc === "rgb(0, 113, 188)" ? "proto-h-blue" : "proto-h-link");
+  }
+  hotspots.forEach(classify);
+
   document.addEventListener("click", function (e) {
     if (e.target.closest(".proto-bar")) return;
     var h = e.target.closest("[data-go]");
