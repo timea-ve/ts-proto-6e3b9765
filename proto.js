@@ -210,7 +210,9 @@
         e.preventDefault();
         dragging = true;
         document.body.classList.add("proto-scrub-dragging");
-        if (zone.setPointerCapture) { try { zone.setPointerCapture(e.pointerId); } catch (_) {} }
+        if (e.currentTarget && e.currentTarget.setPointerCapture) {
+          try { e.currentTarget.setPointerCapture(e.pointerId); } catch (_) {}
+        }
         update(xFromEvent(e));
       }
       function moveDrag(e) {
