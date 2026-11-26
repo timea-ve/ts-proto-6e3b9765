@@ -18,6 +18,16 @@ body { background: #DDE0E4; min-width: 1440px; }
 .proto-h-link:active, .proto-h-link:active * { opacity: 0.72; }
 .proto-h-blue:hover { opacity: 0.72; }
 .proto-h-blue:active { opacity: 0.55; }
+.proto-scrub-zone { position: absolute; cursor: ew-resize; z-index: 6; touch-action: none; user-select: none; -webkit-user-select: none; }
+.proto-scrub-line { pointer-events: none; z-index: 7; }
+.proto-scrub-handle { position: absolute; top: -8px; left: -6px; width: 13px; height: 18px; border-radius: 999px; background: #FFFFFF; border: 1.5px solid #525866; box-shadow: 0 1px 4px rgba(11, 11, 12, 0.18); pointer-events: auto; cursor: ew-resize; transition: border-color 120ms ease, background-color 120ms ease, transform 120ms ease; display: flex; align-items: center; justify-content: center; gap: 2px; }
+.proto-scrub-handle::before, .proto-scrub-handle::after { content: ""; width: 1.5px; height: 8px; border-radius: 1px; background: #7E838A; transition: background-color 120ms ease; }
+.proto-scrub-zone:hover ~ .proto-scrub-line .proto-scrub-handle, .proto-scrub-handle:hover, .proto-scrub-dragging .proto-scrub-handle { border-color: #0071BC; transform: scale(1.08); }
+.proto-scrub-dragging .proto-scrub-handle { background: #0071BC; }
+.proto-scrub-dragging .proto-scrub-handle::before, .proto-scrub-dragging .proto-scrub-handle::after { background: #FFFFFF; }
+.proto-scrub-dragging .proto-scrub-line { background-color: #0071BC !important; }
+.proto-scrub-dot { position: absolute; width: 9px; height: 9px; border-radius: 999px; border: 2px solid #FFFFFF; box-shadow: 0 1px 3px rgba(11, 11, 12, 0.28); transform: translate(-50%, -50%); pointer-events: none; z-index: 8; }
+.proto-scrub-dragging, .proto-scrub-dragging * { user-select: none !important; -webkit-user-select: none !important; cursor: ew-resize !important; }
 .proto-show .proto-hot, .proto-flash .proto-hot { outline: 2px solid rgba(37, 99, 235, 0.75); outline-offset: 1px; border-radius: 6px; }
 .proto-flash .proto-hot { transition: outline-color .6s; }
 .proto-bar { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); z-index: 100; display: flex; align-items: center; gap: 4px;
